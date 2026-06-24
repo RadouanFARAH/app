@@ -1,0 +1,127 @@
+{
+  "project_name": "Twisty",
+  "domain": "B2B Foodservice (Sauces, Spices, Condiments)",
+  "theme": "Light",
+  "archetype": "1 (Organic & Earthy)",
+  "vibe": "Warm, premium, artisanal, reliable, authentic",
+  "colors": {
+    "primary": "#1A1A1A",
+    "primary_description": "Black - Used for primary text, major headings, and strong contrast elements.",
+    "secondary": "#FADBA5",
+    "secondary_description": "Beige/Cream - Used for warm backgrounds, subtle highlights, and softening the contrast.",
+    "background": "#FFFFFF",
+    "background_description": "White - Clean canvas for high-quality food photography.",
+    "accent": "#D9534F",
+    "accent_description": "Subtle warm red (for alerts/buttons if needed, though primarily stick to brand colors).",
+    "rules": [
+      "Use #FADBA5 (Beige/Cream) generously as background sections to create a warm, artisanal feel.",
+      "High contrast: Use #1A1A1A on #FFFFFF or #FADBA5 for maximum legibility.",
+      "Avoid pure black (#000000) and pure gray. Use tinted grays if necessary.",
+      "Do not use generic blue or teal."
+    ]
+  },
+  "typography": {
+    "headings": {
+      "font_family": "\"Citrus Gothic\", \"Bebas Neue\", \"Oswald\", sans-serif",
+      "weights": ["700", "900"],
+      "usage": "Strong, modern, food-brand appropriate. Used for H1, H2, H3.",
+      "rules": ["tracking-tight or tracking-tighter", "leading-none for large text"]
+    },
+    "body": {
+      "font_family": "\"Outfit\", \"Manrope\", sans-serif",
+      "weights": ["400", "500", "600"],
+      "usage": "Clean, legible body text for product descriptions and blog content.",
+      "rules": ["leading-relaxed"]
+    },
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl uppercase tracking-tighter",
+      "h2": "text-3xl sm:text-4xl lg:text-5xl uppercase tracking-tight",
+      "h3": "text-2xl sm:text-3xl uppercase tracking-tight",
+      "h4": "text-xl sm:text-2xl font-bold",
+      "body": "text-base md:text-lg",
+      "small": "text-sm uppercase tracking-[0.2em]"
+    }
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous Spacing Philosophy. Wide margins, breathing room for high-res images.",
+    "scale": "Tailwind standard (p-4, p-8, p-12, p-16, p-24, p-32)",
+    "grid_modes": {
+      "marketing": "MODE A: 'Tetris' Grid. Asymmetrical layouts for storytelling sections.",
+      "catalog": "MODE B: 'Control Room' Grid modified for E-commerce. Clean, 3-4 column grid for product listings with generous gaps (gap-8)."
+    },
+    "rules": [
+      "Containers with borders must have internal padding (p-6 or p-8).",
+      "Mobile-First: Start with grid-cols-1.",
+      "Max image height on mobile: max-h-[80vh]."
+    ]
+  },
+  "surface_strategies": {
+    "cards": "Subtle Neumorphism / Clay look. Soft shadows with sharp inner contrast, 1px subtle border to ground it.",
+    "header": "Crystal Glassmorphism if sticky over images (backdrop-blur-xl bg-white/80), or Solid White/Beige.",
+    "footer": "High contrast. Deep Black (#1A1A1A) background with Beige (#FADBA5) and White text. Massive padding (py-24)."
+  },
+  "motion_and_interactions": {
+    "hover": "Slight lift (-translate-y-1), subtle shadow (shadow-lg) on product cards. Button hover must invert colors or darken slightly.",
+    "transitions": "Smooth transitions on all interactive elements (transition-transform duration-300 ease-out).",
+    "scroll": "Use scroll-triggered micro-interactions for storytelling (fade-in up)."
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "Clean, minimal, 1.5px stroke width. Use for technical specs, allergens, and logistics."
+  },
+  "components": {
+    "buttons": "Square or very slightly rounded (rounded-sm). High contrast (Black bg, White/Beige text).",
+    "forms": "Use standard HTML/Tailwind for layouts, but style inputs minimally (border-b only, or soft gray background with no border).",
+    "filters": "Sidebar or top-bar pill style for catalog categories."
+  },
+  "image_urls": {
+    "hero_backgrounds": [
+      {
+        "url": "https://images.pexels.com/photos/12193823/pexels-photo-12193823.jpeg",
+        "description": "Chefs working diligently in a modern stainless steel kitchen",
+        "category": "Hero / Our Story"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1574966740637-12c84035a4f2",
+        "description": "Chef slicing meat",
+        "category": "Culinary Inspiration"
+      }
+    ],
+    "spices_and_ingredients": [
+      {
+        "url": "https://images.pexels.com/photos/5107128/pexels-photo-5107128.jpeg",
+        "description": "A stylish flat lay of diverse spices and herbs in golden spoons against a dark background.",
+        "category": "Product Category - Spices"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1716816211590-c15a328a5ff0",
+        "description": "Table topped with different types of spices",
+        "category": "Blog / Spices Highlights"
+      }
+    ],
+    "sauces_and_splashes": [
+      {
+        "url": "https://images.pexels.com/photos/3943194/pexels-photo-3943194.jpeg",
+        "description": "Close-up of a smashed tomato creating an artistic splash on a vibrant red surface.",
+        "category": "Product Category - Sauces / Hero Decor"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1617908484187-84ef53cdcede",
+        "description": "Person holding white labeled bottle",
+        "category": "Product Context / Quality"
+      }
+    ]
+  },
+  "data_testid_rules": "All interactive and key informational elements MUST include a data-testid attribute in kebab-case based on their role (e.g., data-testid='contact-form-submit-button', data-testid='product-card-ketchup').",
+  "instructions_to_main_agent": [
+    "Build a static React application using Tailwind CSS.",
+    "Implement the following pages: Homepage, Product Catalogue (with mock filters), Product Detail, PDF Download, Blog, Article Detail, Notre Histoire, FAQ, Contact B2B, Legal pages.",
+    "Use mocked data for the +50 references (at least 10-15 solid mocked items covering Sauces, Spices, Condiments to show the breadth).",
+    "Content must be entirely in French.",
+    "Adhere strictly to the brand colors: #1A1A1A, #FFFFFF, #FADBA5.",
+    "Use 'Citrus Gothic' for main headings with 'Bebas Neue' or 'Oswald' as fallback. Ensure the typography feels bold and appetizing.",
+    "Create 4-8 sections per page.",
+    "Incorporate the provided image URLs in the respective sections.",
+    "Ensure all interactive elements have data-testid attributes."
+  ]
+}
